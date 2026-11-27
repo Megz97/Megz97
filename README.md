@@ -18,15 +18,14 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📈 Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Megz97&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Megz97&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://raw.githubusercontent.com/Megz97/Megz97/output/profile-night-rainbow.svg" alt="3D contribution graph" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Megz97&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Megz97&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" alt="Activity graph" />
 </p>
 
 ---
