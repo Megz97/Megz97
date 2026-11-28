@@ -21,7 +21,7 @@
 ### 📈 Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Megz97/Megz97/output/profile-season-animate.svg" alt="3D contribution graph" />
+  <img src="https://raw.githubusercontent.com/Megz97/Megz97/output/profile-night-green.svg" alt="3D contribution graph" />
 </p>
 
 ---
